@@ -2,59 +2,266 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="익스테이 불광점 홈페이지를 준비하고 있습니다.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#F8F5EF">
-  <title>익스테이 불광점 | EXTAY Bulgwang</title>
-  <style>
-    :root {
-      color-scheme: light;
-      background: #f8f5ef;
-      color: #242423;
-      font-family: "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
-    }
-
-    body {
-      min-height: 100vh;
-      min-height: 100svh;
-      display: grid;
-      place-items: center;
-      box-sizing: border-box;
-      margin: 0;
-      padding: 2rem 1.5rem;
-      text-align: center;
-    }
-
-    main::before {
-      display: block;
-      width: 2rem;
-      height: 3px;
-      margin: 0 auto 1.5rem;
-      background: #d94b00;
-      content: "";
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(1.9rem, 6vw, 3.35rem);
-      line-height: 1.25;
-      letter-spacing: -0.045em;
-      word-break: keep-all;
-    }
-
-    p {
-      margin: 0.875rem 0 0;
-      color: #62605e;
-      font-size: 1rem;
-      line-height: 1.65;
-      word-break: keep-all;
-    }
-  </style>
+  <meta name="description" content="익스테이 불광점의 모바일 홈페이지를 준비하고 있습니다.">
+  <title>익스테이 불광점 | 홈페이지 준비 중</title>
+  <link rel="icon" href="assets/images/extay-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
 </head>
 <body>
-  <main>
-    <h1>익스테이 불광점</h1>
-    <p>홈페이지를 준비하고 있습니다.</p>
-  </main>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <div class="app">
+    <div class="app-header">
+      <header class="top">
+        <button class="icon-button" id="menu-open" type="button" aria-label="전체 메뉴 열기" aria-controls="menu" aria-haspopup="dialog"><span class="hamburger" aria-hidden="true"></span></button>
+        <a class="brand" href="#home" aria-label="익스테이 불광점 홈">
+          <img src="assets/images/extay-logo.svg" alt="" width="76" height="23">
+          <span lang="en">BULGWANG</span>
+        </a>
+        <span class="site-language" aria-label="현재 언어 한국어">KR</span>
+      </header>
+      <aside class="opening-notice" aria-label="홈페이지 공개 상태">홈페이지 준비 중입니다</aside>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <section id="home" class="screen home" data-screen aria-labelledby="home-title">
+        <div class="landing">
+          <figure class="photo-frame landing-photo" data-photo="property" data-alt="익스테이 불광점 대표 사진"><figcaption>숙소 사진 준비 중</figcaption></figure>
+          <div class="landing-copy">
+            <p class="landing-name" lang="en"><span>EXTAY</span> <span>BULGWANG</span></p>
+            <h1 id="home-title" tabindex="-1">익스테이 불광점</h1>
+            <a class="button hero-button" href="#booking">예약 안내</a>
+            <a class="hero-scroll" href="#quick-access">숙소 안내 보기<span aria-hidden="true"></span></a>
+          </div>
+        </div>
+
+        <section id="quick-access" class="home-block" aria-labelledby="quick-title" tabindex="-1">
+          <div class="guide-hub">
+            <div class="hub-intro"><div><p class="label" lang="en">EXTAY CONCIERGE</p><h2 id="quick-title">무엇을 도와드릴까요?</h2></div><img src="assets/images/extay-logo.svg" alt="" width="66" height="20"></div>
+            <p class="pending">투숙 안내 준비 중</p>
+            <div class="quick-links">
+              <a href="#checkin"><span class="icon" aria-hidden="true">login</span>체크인</a>
+              <a href="#location"><span class="icon" aria-hidden="true">location_on</span>오시는 길</a>
+              <a href="#wifi"><span class="icon" aria-hidden="true">wifi</span>Wi-Fi</a>
+              <a href="#facilities"><span class="icon" aria-hidden="true">countertops</span>시설 이용</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-block" aria-labelledby="essentials-title">
+          <p class="label" lang="en">STAY ESSENTIALS</p>
+          <h2 id="essentials-title">숙소 정보 한눈에 보기</h2>
+          <div class="essentials">
+            <a href="#checkin"><strong>체크인</strong><span>준비 중</span></a>
+            <a href="#checkout"><strong>체크아웃</strong><span>준비 중</span></a>
+            <a href="#luggage"><strong>짐 보관</strong><span>준비 중</span></a>
+            <a href="#location"><strong>숙소 위치</strong><span>준비 중</span></a>
+          </div>
+        </section>
+
+        <section class="home-block" aria-labelledby="intro-title">
+          <p class="label" lang="en">STAY STORY</p>
+          <h2 id="intro-title">숙소 소개</h2>
+          <figure class="photo-frame story-photo" data-photo="story" data-alt="익스테이 불광점 숙소 소개 사진"><figcaption>숙소 소개 준비 중</figcaption></figure>
+        </section>
+
+        <section class="home-block" aria-labelledby="room-preview-title">
+          <p class="label" lang="en">ROOM PHOTOS</p>
+          <div class="block-heading"><h2 id="room-preview-title">객실 둘러보기</h2><a href="#rooms">전체 보기</a></div>
+          <a class="gallery-mosaic" href="#rooms" aria-label="객실·공용 공간·욕실 사진 둘러보기">
+            <figure class="photo-frame mosaic-photo" data-photo="room" data-alt="익스테이 불광점 객실 사진"><figcaption>객실</figcaption></figure>
+            <figure class="photo-frame mosaic-photo" data-photo="common" data-alt="익스테이 불광점 공용 공간 사진"><figcaption>공용 공간</figcaption></figure>
+            <figure class="photo-frame mosaic-photo" data-photo="bathroom" data-alt="익스테이 불광점 욕실 사진"><figcaption>욕실</figcaption></figure>
+          </a>
+        </section>
+
+        <section class="home-block" aria-labelledby="location-preview-title">
+          <p class="label" lang="en">GETTING HERE</p>
+          <h2 id="location-preview-title">위치와 교통</h2>
+          <a class="row-link" href="#location"><span class="icon" aria-hidden="true">map</span><span>찾아오는 길과 지도</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="airport-card" href="#airport"><span>공항에서 숙소까지</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="airport-card" href="#airport-departure"><span>숙소에서 공항까지</span><span class="chevron" aria-hidden="true"></span></a>
+        </section>
+
+        <section class="home-block" aria-labelledby="nearby-title">
+          <p class="label" lang="en">EXTAY LOCAL NOTES</p>
+          <h2 id="nearby-title">주변 추천</h2>
+          <a class="row-link" href="#local"><span class="icon" aria-hidden="true">restaurant</span><span>주변 맛집</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#tours"><span class="icon" aria-hidden="true">near_me</span><span>추천 근교 투어</span><span class="chevron" aria-hidden="true"></span></a>
+        </section>
+
+        <section class="home-block" aria-labelledby="guide-title">
+          <h2 id="guide-title">투숙 중 자주 찾는 정보</h2>
+          <a class="row-link" href="#facilities"><span class="icon" aria-hidden="true">countertops</span><span>객실·시설 이용 안내</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#laundry"><span class="icon" aria-hidden="true">local_laundry_service</span><span>세탁 안내</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#trash"><span class="icon" aria-hidden="true">delete_outline</span><span>쓰레기 분리배출</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#stay"><span class="icon" aria-hidden="true">info</span><span>투숙 안내 전체 보기</span><span class="chevron" aria-hidden="true"></span></a>
+          <div class="card card-copy help-card"><h2>도움이 필요할 때</h2><p class="pending">숙소 문의 및 예약 채널 준비 중</p><a class="button button-outline" href="#help">문의 안내</a></div>
+        </section>
+        <footer class="footer"><span lang="en">EXTAY BULGWANG</span></footer>
+      </section>
+
+      <section id="rooms" class="screen" data-screen aria-labelledby="rooms-title">
+        <div class="screen-heading"><a class="back-link" href="#home">홈</a><p lang="en">ROOM GALLERY</p><h1 id="rooms-title" tabindex="-1">객실 둘러보기</h1></div>
+        <div class="content room-list">
+          <article class="card room"><figure class="photo-frame room-photo" data-photo="room" data-alt="익스테이 불광점 객실 사진"><figcaption>객실 사진 준비 중</figcaption></figure><div class="card-copy"><h2>객실</h2><p class="pending">객실 유형·정원 안내 준비 중</p></div></article>
+          <article class="card room"><figure class="photo-frame room-photo" data-photo="common" data-alt="익스테이 불광점 공용 공간 사진"><figcaption>공용 공간 사진 준비 중</figcaption></figure><div class="card-copy"><h2>공용 공간</h2></div></article>
+          <article class="card room"><figure class="photo-frame room-photo" data-photo="bathroom" data-alt="익스테이 불광점 욕실 사진"><figcaption>욕실 사진 준비 중</figcaption></figure><div class="card-copy"><h2>욕실</h2></div></article>
+        </div>
+      </section>
+
+      <section id="stay" class="screen" data-screen aria-labelledby="stay-title">
+        <div class="screen-heading"><a class="back-link" href="#home">홈</a><p lang="en">STAY GUIDE</p><h1 id="stay-title" tabindex="-1">투숙 안내</h1></div>
+        <div class="content link-list">
+          <a class="row-link" href="#checkin"><span class="icon" aria-hidden="true">login</span><span>체크인·체크아웃</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#luggage"><span class="icon" aria-hidden="true">luggage</span><span>짐 보관</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#wifi"><span class="icon" aria-hidden="true">wifi</span><span>Wi-Fi</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#facilities"><span class="icon" aria-hidden="true">countertops</span><span>객실·시설 이용</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#laundry"><span class="icon" aria-hidden="true">local_laundry_service</span><span>세탁 안내</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#trash"><span class="icon" aria-hidden="true">delete_outline</span><span>쓰레기 분리배출</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#rules"><span class="icon" aria-hidden="true">description</span><span>숙소 이용 규칙</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#help"><span class="icon" aria-hidden="true">support_agent</span><span>예약 변경·투숙 문의</span><span class="chevron" aria-hidden="true"></span></a>
+        </div>
+      </section>
+
+      <section id="checkin" class="screen" data-screen aria-labelledby="checkin-title">
+        <div class="screen-heading"><a class="back-link" href="#stay">투숙 안내</a><p lang="en">SELF CHECK-IN / OUT</p><h1 id="checkin-title" tabindex="-1">체크인·체크아웃</h1></div>
+        <img class="screen-photo" src="assets/images/menu-heroes/checkinout-hero.jpg" alt="" loading="lazy" width="480" height="210">
+        <div class="content">
+          <article class="card card-copy"><h2>체크인 방법</h2><p class="pending">준비 중</p></article>
+          <article id="checkout" tabindex="-1" class="card card-copy"><h2>체크아웃 방법</h2><p class="pending">준비 중</p></article>
+          <article id="luggage" tabindex="-1" class="card card-copy"><h2>짐 보관</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+
+      <section id="location" class="screen" data-screen aria-labelledby="location-title">
+        <div class="screen-heading"><a class="back-link" href="#home">홈</a><p lang="en">GETTING HERE</p><h1 id="location-title" tabindex="-1">찾아오는 길</h1></div>
+        <img class="screen-photo" src="assets/images/menu-heroes/transportation-hero.jpg" alt="" loading="lazy" width="480" height="210">
+        <div class="content">
+          <article class="card card-copy"><h2>숙소 주소·지도</h2><p class="pending">준비 중</p></article>
+          <article id="transport" tabindex="-1" class="card card-copy"><h2>대중교통·주차</h2><p class="pending">준비 중</p></article>
+          <figure class="photo-frame entrance-photo" data-photo="entrance" data-alt="익스테이 불광점 건물 입구"><figcaption>건물 입구 사진 준비 중</figcaption></figure>
+          <a class="row-link" href="#airport"><span class="icon" aria-hidden="true">near_me</span><span>공항에서 숙소까지</span><span class="chevron" aria-hidden="true"></span></a>
+          <a class="row-link" href="#airport-departure"><span class="icon" aria-hidden="true">near_me</span><span>숙소에서 공항까지</span><span class="chevron" aria-hidden="true"></span></a>
+        </div>
+      </section>
+
+      <section id="airport" class="screen" data-screen aria-labelledby="airport-title">
+        <div class="screen-heading"><a class="back-link" href="#location">찾아오는 길</a><p lang="en">AIRPORT ACCESS</p><h1 id="airport-title" tabindex="-1">공항에서 숙소까지</h1></div>
+        <img class="screen-photo" src="assets/images/menu-heroes/transportation-hero.jpg" alt="" loading="lazy" width="480" height="210">
+        <div class="content">
+          <article class="card card-copy"><h2>공항교통 안내</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+
+      <section id="airport-departure" class="screen" data-screen aria-labelledby="airport-departure-title">
+        <div class="screen-heading"><a class="back-link" href="#location">찾아오는 길</a><p lang="en">AIRPORT DEPARTURE</p><h1 id="airport-departure-title" tabindex="-1">숙소에서 공항까지</h1></div>
+        <img class="screen-photo" src="assets/images/menu-heroes/transportation-hero.jpg" alt="" loading="lazy" width="480" height="210">
+        <div class="content">
+          <article class="card card-copy"><h2>공항으로 가는 방법</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+
+      <section id="wifi" class="screen" data-screen aria-labelledby="wifi-title">
+        <div class="screen-heading"><a class="back-link" href="#stay">투숙 안내</a><p lang="en">IN-HOUSE WI-FI</p><h1 id="wifi-title" tabindex="-1">Wi-Fi</h1></div>
+        <img class="screen-photo" src="assets/images/menu-heroes/wifi-hero.jpg" alt="" loading="lazy" width="480" height="210">
+        <div class="content">
+          <article class="card card-copy"><h2>Wi-Fi 연결 안내</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+
+      <section id="facilities" class="screen" data-screen aria-labelledby="facilities-title">
+        <div class="screen-heading"><a class="back-link" href="#stay">투숙 안내</a><p lang="en">FACILITIES</p><h1 id="facilities-title" tabindex="-1">객실·시설 이용</h1></div>
+        <div class="content">
+          <article id="lounge" tabindex="-1" class="card card-copy"><h2>라운지·공용 주방</h2><p class="pending">준비 중</p></article>
+          <article class="card card-copy"><h2>객실 기기 사용법</h2><p class="pending">준비 중</p></article>
+          <article class="card card-copy"><h2>공용시설 이용</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+
+      <section id="laundry" class="screen" data-screen aria-labelledby="laundry-title">
+        <div class="screen-heading"><a class="back-link" href="#stay">투숙 안내</a><p lang="en">LAUNDRY GUIDE</p><h1 id="laundry-title" tabindex="-1">세탁 안내</h1></div>
+        <img class="screen-photo" src="assets/images/menu-heroes/laundry-hero.webp" alt="" loading="lazy" width="480" height="210">
+        <div class="content">
+          <article class="card card-copy"><h2>세탁기·건조기 이용</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+
+      <section id="trash" class="screen" data-screen aria-labelledby="trash-title">
+        <div class="screen-heading"><a class="back-link" href="#stay">투숙 안내</a><p lang="en">WASTE SORTING</p><h1 id="trash-title" tabindex="-1">쓰레기 분리배출</h1></div>
+        <img class="screen-photo" src="assets/images/menu-heroes/trash-hero.png" alt="" loading="lazy" width="480" height="210">
+        <div class="content">
+          <article class="card card-copy"><h2>일반·재활용·음식물 배출</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+
+      <section id="rules" class="screen" data-screen aria-labelledby="rules-title">
+        <div class="screen-heading"><a class="back-link" href="#stay">투숙 안내</a><p lang="en">HOUSE RULES</p><h1 id="rules-title" tabindex="-1">숙소 이용 규칙</h1></div>
+        <div class="content">
+          <article class="card card-copy"><h2>투숙 규칙</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+
+      <section id="local" class="screen" data-screen aria-labelledby="local-title">
+        <div class="screen-heading"><a class="back-link" href="#home">홈</a><p lang="en">EXTAY LOCAL NOTES</p><h1 id="local-title" tabindex="-1">주변 맛집</h1></div>
+        <img class="screen-photo" src="assets/images/menu-heroes/restaurants-hero.jpg" alt="" loading="lazy" width="480" height="210">
+        <div class="content">
+          <article class="card card-copy"><h2>주변 식당과 카페</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+
+      <section id="tours" class="screen" data-screen aria-labelledby="tours-title">
+        <div class="screen-heading"><a class="back-link" href="#home">홈</a><p lang="en">NEARBY TOURS</p><h1 id="tours-title" tabindex="-1">추천 근교 투어</h1></div>
+        <img class="screen-photo" src="assets/images/menu-heroes/seoul-my-soul-night-hero.webp" alt="" loading="lazy" width="480" height="210">
+        <div class="content">
+          <article class="card card-copy"><h2>숙소에서 출발하는 추천 코스</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+
+      <section id="booking" class="screen" data-screen aria-labelledby="booking-title">
+        <div class="screen-heading"><a class="back-link" href="#home">홈</a><p lang="en">BOOKING</p><h1 id="booking-title" tabindex="-1">예약 안내</h1></div>
+        <div class="content">
+          <article class="card card-copy"><h2>예약 채널</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+
+      <section id="help" class="screen" data-screen aria-labelledby="help-title">
+        <div class="screen-heading"><a class="back-link" href="#stay">투숙 안내</a><p lang="en">GUEST SUPPORT</p><h1 id="help-title" tabindex="-1">예약 변경·투숙 문의</h1></div>
+        <div class="content">
+          <article class="card card-copy"><h2>숙소 문의</h2><p class="pending">준비 중</p></article>
+          <article class="card card-copy"><h2>예약 변경·취소</h2><p class="pending">준비 중</p></article>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom" aria-label="투숙 안내 빠른 메뉴">
+      <a href="#home"><span class="icon" aria-hidden="true">home</span><span>홈</span></a>
+      <a href="#wifi"><span class="icon" aria-hidden="true">wifi</span><span>Wi-Fi</span></a>
+      <a href="#facilities"><span class="icon" aria-hidden="true">countertops</span><span>시설 이용</span></a>
+      <a href="#laundry"><span class="icon" aria-hidden="true">local_laundry_service</span><span>세탁</span></a>
+      <a href="#trash"><span class="icon" aria-hidden="true">delete_outline</span><span>분리배출</span></a>
+    </nav>
+  </div>
+
+  <dialog class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="menu-head">
+      <img src="assets/images/extay-logo.svg" alt="" width="74" height="22">
+      <h2 id="menu-title" class="visually-hidden">전체 메뉴</h2>
+      <form method="dialog"><button class="icon-button" type="submit" aria-label="전체 메뉴 닫기"><span class="close-icon" aria-hidden="true"></span></button></form>
+    </div>
+    <nav aria-label="전체 메뉴">
+      <a class="row-link" href="#booking"><span class="icon" aria-hidden="true">event_available</span><span>예약 안내</span><span class="chevron" aria-hidden="true"></span></a>
+      <a class="row-link" href="#home"><span class="icon" aria-hidden="true">home</span><span>홈</span><span class="chevron" aria-hidden="true"></span></a>
+      <a class="row-link" href="#rooms"><span class="icon" aria-hidden="true">photo_library</span><span>객실 둘러보기</span><span class="chevron" aria-hidden="true"></span></a>
+      <a class="row-link" href="#location"><span class="icon" aria-hidden="true">map</span><span>찾아오는 길</span><span class="chevron" aria-hidden="true"></span></a>
+      <a class="row-link" href="#checkin"><span class="icon" aria-hidden="true">login</span><span>체크인·체크아웃</span><span class="chevron" aria-hidden="true"></span></a>
+      <a class="row-link" href="#stay"><span class="icon" aria-hidden="true">info</span><span>투숙 안내</span><span class="chevron" aria-hidden="true"></span></a>
+      <a class="row-link" href="#local"><span class="icon" aria-hidden="true">restaurant</span><span>주변 맛집</span><span class="chevron" aria-hidden="true"></span></a>
+      <a class="row-link" href="#tours"><span class="icon" aria-hidden="true">near_me</span><span>추천 근교 투어</span><span class="chevron" aria-hidden="true"></span></a>
+    </nav>
+  </dialog>
 </body>
 </html>
